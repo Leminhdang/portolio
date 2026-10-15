@@ -63,7 +63,7 @@
   const translations = {
     vi: {
       'meta.title': 'Lê Minh Đăng — Mobile Developer (React Native)',
-      'meta.description': 'Portfolio của Lê Minh Đăng — Mobile Developer chuyên React Native, ReactJS và Laravel API, với {years}+ năm kinh nghiệm phát triển và phát hành ứng dụng lên App Store & Google Play.',
+      'meta.description': 'Portfolio của Lê Minh Đăng — Mobile Developer chuyên React Native, với {years}+ năm kinh nghiệm phát triển và phát hành ứng dụng đa nền tảng iOS & Android lên App Store & Google Play.',
 
       'a11y.skip': 'Bỏ qua đến nội dung chính',
       'a11y.mainNav': 'Điều hướng chính',
@@ -87,7 +87,7 @@
 
       'hero.badge': 'Hiện là Mobile Developer tại SCCK',
       'hero.greeting': 'Xin chào, tôi là',
-      'hero.tagline': 'Tôi xây dựng ứng dụng di động bằng React Native — từ giao diện, RESTful API (Laravel) đến phát hành lên App Store & Google Play — với code sạch và hiệu năng tối ưu.',
+      'hero.tagline': 'Tôi phát triển ứng dụng di động đa nền tảng iOS & Android bằng React Native — từ dựng kiến trúc, chuyển thiết kế Figma thành UI component tái sử dụng đến phát hành lên App Store & Google Play — với code gọn gàng, dễ bảo trì và hiệu năng tối ưu.',
       'hero.ctaCv': 'Tải CV',
       'hero.ctaContact': 'Liên hệ với tôi',
       'hero.chipApps': '4 ứng dụng trên Store',
@@ -97,7 +97,7 @@
       'about.title': 'Về tôi',
       'about.subtitle': 'Lập trình viên di động yêu thích việc biến ý tưởng thành sản phẩm thật trong tay người dùng.',
       'about.introTitle': 'Tôi là Đăng 👋',
-      'about.introText': 'Tôi là <strong>Mobile Developer</strong> với <strong>{years}+ năm kinh nghiệm</strong> phát triển ứng dụng bằng <strong>React Native</strong> và <strong>ReactJS</strong>. Hiện tôi đang xây dựng hệ sinh thái thương mại điện tử cơ khí <strong>SCCK</strong> và kiêm luôn phần RESTful API bằng Laravel để tính năng ra mắt nhanh hơn.',
+      'about.introText': 'Tôi là <strong>Mobile Developer</strong> với <strong>{years}+ năm kinh nghiệm</strong> chuyên phát triển ứng dụng đa nền tảng bằng <strong>React Native</strong>. Hiện tôi đang phát triển hệ sinh thái thương mại điện tử cơ khí <strong>SCCK</strong>, gồm ứng dụng mua sắm cho khách hàng và ứng dụng quản lý cho nhà bán hàng.',
       'about.introText2': 'Tôi tham gia trọn vòng đời sản phẩm: dựng kiến trúc, chuyển thiết kế Figma thành component tái sử dụng, tích hợp API, rồi build và phát hành lên App Store & Google Play.',
       'about.location': 'Gò Vấp, TP. Hồ Chí Minh',
 
@@ -127,7 +127,7 @@
       'skills.offline': 'Đồng bộ & xử lý offline',
       'skills.release': 'Phát hành App Store & Google Play',
       'skills.frontend.desc': 'Giao diện web hiện đại với ReactJS',
-      'skills.backend.desc': 'RESTful API phục vụ ứng dụng di động',
+      'skills.backend.desc': 'Tích hợp RESTful API & hỗ trợ phía server',
       'skills.tools.title': 'Thiết kế & Công cụ',
       'skills.tools.desc': 'Từ bản thiết kế đến sản phẩm hoàn chỉnh',
       'skills.signing': 'Chứng chỉ & ký ứng dụng',
@@ -145,7 +145,7 @@
 
       'job1.summary': 'Phát triển và vận hành hệ sinh thái thương mại điện tử cơ khí SCCK, gồm ứng dụng mua sắm cho khách hàng và ứng dụng quản lý cho nhà bán hàng.',
       'job1.b1': '<strong>Mobile App (React Native):</strong> Xây dựng trọn gói các tính năng Trang chủ, Tìm kiếm, Giỏ hàng, Thanh toán và Nhắn tin; dùng Redux Saga quản lý state và các tác vụ bất đồng bộ phức tạp (đồng bộ dữ liệu, xử lý offline).',
-      'job1.b2': '<strong>API (Laravel):</strong> Trực tiếp thiết kế và xây dựng RESTful API cho Mobile App, đảm bảo dữ liệu đúng format và tối ưu hiển thị trên di động; chủ động xử lý logic phía server, giảm phụ thuộc vào đội Backend.',
+      'job1.b2': 'Hỗ trợ viết RESTful API (Laravel) phục vụ Mobile App, đảm bảo dữ liệu trả về đúng format cho hiển thị trên di động.',
       'job1.b3': '<strong>Tái cấu trúc (SCCK Seller):</strong> Refactor toàn bộ source code và tổ chức lại thư mục dự án giúp code gọn, dễ đọc, dễ bảo trì; xây dựng module Quản lý sản phẩm, Theo dõi đơn hàng, Thống kê doanh thu và Chat.',
       'job1.b4': '<strong>Vận hành & phát hành:</strong> Tích hợp OTA Update để triển khai hot-fix tức thì; quản lý quy trình build, đưa ứng dụng lên store, theo dõi lỗi và cập nhật tính năng định kỳ.',
 
@@ -167,7 +167,7 @@
       'p1.f1': 'Trang chủ, Tìm kiếm, Giỏ hàng, Thanh toán',
       'p1.f2': 'Nhắn tin trong ứng dụng',
       'p1.f3': 'Đồng bộ dữ liệu & xử lý offline với Redux Saga',
-      'p1.f4': 'RESTful API Laravel do tôi trực tiếp xây dựng',
+      'p1.f4': 'Build & phát hành lên App Store, Google Play',
 
       'p2.name': 'SCCK Seller',
       'p2.cat': 'Quản lý bán hàng · Mobile',
@@ -219,7 +219,7 @@
 
     en: {
       'meta.title': 'Lê Minh Đăng — Mobile Developer (React Native)',
-      'meta.description': 'Portfolio of Lê Minh Đăng — a Mobile Developer specializing in React Native, ReactJS and Laravel APIs, with {years}+ years of building and shipping apps to the App Store & Google Play.',
+      'meta.description': 'Portfolio of Lê Minh Đăng — a Mobile Developer specializing in React Native, with {years}+ years of building and shipping cross-platform iOS & Android apps to the App Store & Google Play.',
 
       'a11y.skip': 'Skip to main content',
       'a11y.mainNav': 'Main navigation',
@@ -243,7 +243,7 @@
 
       'hero.badge': 'Currently Mobile Developer at SCCK',
       'hero.greeting': "Hi there, I'm",
-      'hero.tagline': 'I build mobile apps with React Native — from the UI and Laravel RESTful APIs all the way to App Store & Google Play releases — with clean code and solid performance.',
+      'hero.tagline': 'I build cross-platform iOS & Android apps with React Native — from setting up the architecture and turning Figma designs into reusable UI components to shipping on the App Store & Google Play — with clean, maintainable code and optimized performance.',
       'hero.ctaCv': 'Download CV',
       'hero.ctaContact': 'Get in touch',
       'hero.chipApps': '4 apps on the stores',
@@ -253,7 +253,7 @@
       'about.title': 'About me',
       'about.subtitle': "A mobile developer who loves turning ideas into real products in users' hands.",
       'about.introTitle': "Hi, I'm Đăng 👋",
-      'about.introText': "I'm a <strong>Mobile Developer</strong> with <strong>{years}+ years of experience</strong> building apps with <strong>React Native</strong> and <strong>ReactJS</strong>. I'm currently building <strong>SCCK</strong>, a mechanical e-commerce ecosystem, and I also write its RESTful APIs in Laravel so features ship faster.",
+      'about.introText': "I'm a <strong>Mobile Developer</strong> with <strong>{years}+ years of experience</strong> specializing in cross-platform apps with <strong>React Native</strong>. I'm currently building <strong>SCCK</strong>, a mechanical e-commerce ecosystem with a shopping app for customers and a management app for sellers.",
       'about.introText2': 'I work across the whole product lifecycle: setting up the architecture, turning Figma designs into reusable components, integrating APIs, then building and releasing to the App Store & Google Play.',
       'about.location': 'Go Vap, Ho Chi Minh City',
 
@@ -283,7 +283,7 @@
       'skills.offline': 'Data sync & offline handling',
       'skills.release': 'App Store & Google Play releases',
       'skills.frontend.desc': 'Modern web interfaces with ReactJS',
-      'skills.backend.desc': 'RESTful APIs that power mobile apps',
+      'skills.backend.desc': 'RESTful API integration & server-side support',
       'skills.tools.title': 'Design & Tools',
       'skills.tools.desc': 'From design file to finished product',
       'skills.signing': 'Certificates & app signing',
@@ -301,7 +301,7 @@
 
       'job1.summary': 'Building and running the SCCK mechanical e-commerce ecosystem: a shopping app for customers and a management app for sellers.',
       'job1.b1': '<strong>Mobile app (React Native):</strong> Built end-to-end Home, Search, Cart, Payment and Messaging features; used Redux Saga for state management and complex async tasks (data sync, offline processing).',
-      'job1.b2': '<strong>API (Laravel):</strong> Designed and built RESTful APIs for the mobile app with the right data formats, optimized for mobile display; owned server-side logic to reduce dependency on the backend team and speed up delivery.',
+      'job1.b2': 'Helped write RESTful APIs (Laravel) for the mobile app, making sure responses came back in the right format for mobile display.',
       'job1.b3': '<strong>Refactoring (SCCK Partner):</strong> Refactored the entire codebase and restructured the project for cleaner, more readable and maintainable code; built Product Management, Order Tracking, Revenue Statistics and Chat modules.',
       'job1.b4': '<strong>Operations & release:</strong> Integrated OTA updates to ship hot-fixes instantly; managed builds, store publishing, bug tracking and regular feature releases.',
 
@@ -323,7 +323,7 @@
       'p1.f1': 'Home, Search, Cart and Payment',
       'p1.f2': 'In-app messaging',
       'p1.f3': 'Data sync & offline handling with Redux Saga',
-      'p1.f4': 'Laravel RESTful API built by me',
+      'p1.f4': 'Built & shipped to the App Store and Google Play',
 
       'p2.name': 'SCCK Partner',
       'p2.cat': 'Seller management · Mobile',
